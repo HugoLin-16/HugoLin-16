@@ -42,8 +42,3 @@
 
 <br/>
 
-### GitHub's Stats
-
-<a href="https://github.com/HugoLin-16" >
-  <img style="margin:0.5rem" src="https://github-readme-stats.vercel.app/api?username=HugoLin-16&show_icons=true&count_private=true&hide=issues,stars,prs,contribs&theme=dracula" alt="Minghao's GitHub Stats" />
-</a>
