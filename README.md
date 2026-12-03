@@ -2,7 +2,7 @@
 
 <br/>
 
-- 👨🏻‍💻 Current software engineer intern at METY Technology
+- 👨🏻‍💻 Forward-deployed engineer at Checksum (previously software engineer intern at METY Technology)
 - 🎓 Graduated from UC Davis with a Computer Science Major
 - 🎓 Currently pursuing a Master's degree at the University of Illinois - Urbana Champaign
 - 🏸 Exercise: I Love Playing Badminton and gym
